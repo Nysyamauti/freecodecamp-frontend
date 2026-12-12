@@ -22,6 +22,10 @@ This is a personal learning project. It also serves as a public portfolio of my 
 
 ## ⚙️ Requirements
 
+### Tools & Environment
+- **Code Editor:** VS Code (or any preferred IDE).
+- **freeCodeCamp Account:** To follow the roadmap of the Front-End Development Libraries Certification.
+
 ## 📎 Resources
 - 📚 **Course roadmap:** [Front-End Development Libraries Certification](https://www.freecodecamp.org/learn/front-end-development-libraries-v9/#lecture-introduction-to-javascript-libraries-and-frameworks)
 
