@@ -16,7 +16,7 @@ This is a personal learning project. It also serves as a public portfolio of my 
 ## 🗺️ Course roadmap
 | # | Course | Description | Folder | Status |
 |---|---|---|---|---|
-| 01 | **React Fundamentals** | Covers foundational concepts of the React UI library | [react-fundamentals](./react-fundamentals/) | ⏳ Not started |
+| 01 | **React Fundamentals** | Covers foundational concepts of the React UI library | [01-react-fundamentals](./01-react-fundamentals/) | ⏳ Not started |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
